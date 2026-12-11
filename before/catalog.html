@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Каталог товаров учебного интернет-магазина."
+    />
+    <title>Каталог товаров — Учебный интернет-магазин</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+    <script src="js/data.js" defer></script>
+    <script src="js/main.js" defer></script>
+    <script src="js/cart.js" defer></script>
+    <script src="js/catalog.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Перейти к основному содержимому</a>
+    <header class="site-header">
+      <div class="site-header__inner">
+        <a class="site-header__logo" href="index.html">ShopProject</a>
+        <nav class="site-nav" aria-label="Основная навигация">
+          <ul class="site-nav__list">
+            <li class="site-nav__item">
+              <a class="site-nav__link" href="index.html">Главная</a>
+            </li>
+            <li class="site-nav__item">
+              <a
+                class="site-nav__link site-nav__link--active" aria-current="page"
+                href="catalog.html"
+                >Каталог</a
+              >
+            </li>
+            <li class="site-nav__item">
+              <a class="site-nav__link" href="product.html">Товар</a>
+            </li>
+            <li class="site-nav__item">
+              <a class="site-nav__link" href="order.html">Заявка</a>
+            </li>
+            <li class="site-nav__item">
+              <a class="site-nav__link" href="contacts.html">Контакты</a>
+            </li>
+            <li class="site-nav__item">
+              <a class="site-nav__link" href="index.html#advantages"
+                >Преимущества</a
+              >
+            </li>
+            <li class="site-nav__item">
+              <a class="site-nav__link" href="index.html#popular"
+                >Популярные товары</a
+              >
+            </li>
+            <li class="site-nav__item">
+              <a class="site-nav__link" href="index.html#contacts"
+                >Обратная связь</a
+              >
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" tabindex="-1">
+      <nav class="breadcrumbs" aria-label="Хлебные крошки">
+        <a class="breadcrumbs__link" href="index.html">Главная</a>
+        <span class="breadcrumbs__current">Каталог</span>
+      </nav>
+
+      <section class="section">
+        <h1>Каталог товаров</h1>
+        <p>
+          Выберите категорию или найдите товар по названию.
+        </p>
+      </section>
+
+      <section class="section catalog-body" aria-label="Управление каталогом">
+        <div class="catalog-controls">
+          <label for="catalog-search">
+            Поиск по названию
+            <input id="catalog-search" type="search">
+          </label>
+          <label for="category-filter">
+            Категория
+            <select id="category-filter">
+              <option value="all">Все категории</option>
+              <option value="kitchen">Кухня</option>
+              <option value="home">Дом</option>
+              <option value="electronics">Электроника</option>
+            </select>
+          </label>
+          <label for="sort-select">
+            Сортировка
+            <select id="sort-select">
+              <option value="default">По умолчанию</option>
+              <option value="price-asc">Сначала дешевле</option>
+              <option value="price-desc">Сначала дороже</option>
+              <option value="title-asc">По названию А–Я</option>
+            </select>
+          </label>
+        </div>
+        <p class="catalog-count" aria-live="polite"></p>
+        <p><a href="cart.html">Открыть корзину</a> · <span class="cart-counter" aria-live="polite">В корзине: 0</span></p>
+        <div class="catalog-empty" hidden>
+          <p>По выбранным условиям товары не найдены.</p>
+          <button type="button" class="button button--primary" id="reset-catalog">Сбросить фильтры</button>
+        </div>
+        <div class="products-grid" data-products-container></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>&copy; 2026 Учебный проект. Все права защищены.</p>
+      <p>Дисциплина: Фронтенд и бэкенд разработка</p>
+    </footer>
+  </body>
+</html>
