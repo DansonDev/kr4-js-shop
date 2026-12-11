@@ -19,14 +19,17 @@ function createProductCard(product) {
   title.className = 'product-card__title';
   title.textContent = product.title;
   const description = document.createElement('p');
+  description.className = 'product-card__description';
   description.textContent = product.description;
   const price = document.createElement('p');
   price.className = 'product-card__price';
   price.textContent = formatPrice(calculateFinalPrice(product.price, product.discountPercent));
   const status = document.createElement('p');
+  status.className = 'product-card__status';
   status.textContent = `${getProductStatus(product)} · Рейтинг ${product.rating}`;
+  if (product.isAvailable) status.classList.add('product-card__status--available');
   const button = document.createElement('button');
-  button.className = 'button button--primary';
+  button.className = 'button button--primary product-card__button';
   button.type = 'button';
   button.dataset.productId = product.id;
   button.textContent = 'В корзину';

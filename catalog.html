@@ -74,19 +74,31 @@
         </p>
       </section>
 
-      <section class="section" aria-label="Управление каталогом">
-        <p><label for="catalog-search">Поиск по названию</label>
-          <input id="catalog-search" type="search"></p>
-        <p><label for="category-filter">Категория</label>
-          <select id="category-filter">
-            <option value="all">Все категории</option><option value="kitchen">Кухня</option>
-            <option value="home">Дом</option><option value="electronics">Электроника</option>
-          </select></p>
-        <p><label for="sort-select">Сортировка</label>
-          <select id="sort-select">
-            <option value="default">По умолчанию</option><option value="price-asc">Сначала дешевле</option>
-            <option value="price-desc">Сначала дороже</option><option value="title-asc">По названию А–Я</option>
-          </select></p>
+      <section class="section catalog-body" aria-label="Управление каталогом">
+        <div class="catalog-controls">
+          <label for="catalog-search">
+            Поиск по названию
+            <input id="catalog-search" type="search">
+          </label>
+          <label for="category-filter">
+            Категория
+            <select id="category-filter">
+              <option value="all">Все категории</option>
+              <option value="kitchen">Кухня</option>
+              <option value="home">Дом</option>
+              <option value="electronics">Электроника</option>
+            </select>
+          </label>
+          <label for="sort-select">
+            Сортировка
+            <select id="sort-select">
+              <option value="default">По умолчанию</option>
+              <option value="price-asc">Сначала дешевле</option>
+              <option value="price-desc">Сначала дороже</option>
+              <option value="title-asc">По названию А–Я</option>
+            </select>
+          </label>
+        </div>
         <p class="catalog-count" aria-live="polite"></p>
         <p><a href="cart.html">Открыть корзину</a> · <span class="cart-counter" aria-live="polite">В корзине: 0</span></p>
         <div class="catalog-empty" hidden>
