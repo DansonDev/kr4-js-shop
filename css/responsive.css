@@ -315,7 +315,8 @@ main {
 .home-page .hero {
   gap: var(--space-xl);
   padding: clamp(24px, 5vw, 48px);
-  border: 1px solid #d5e4f6;
+  border: 1px solid var(--color-border);
+  background-color: var(--color-surface);
 }
 
 .home-page .hero__title,
@@ -330,10 +331,17 @@ main {
 
 .home-page .hero .button {
   justify-self: start;
+  color: #242424;
+  background-color: #ffcd52;
+}
+
+.home-page .hero .button:hover {
+  background-color: #efb934;
 }
 
 .home-page .hero__image {
-  border: 1px solid #d5e4f6;
+  max-height: 290px;
+  object-fit: contain;
   border-radius: var(--radius-md);
 }
 
@@ -357,6 +365,35 @@ main {
 .home-page .product-card__price {
   margin-bottom: var(--space-sm);
   color: var(--color-primary-dark);
+}
+
+.home-page .product-card__image,
+.catalog-page .product-card__image {
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+  background-color: #f1f3f5;
+}
+
+.catalog-page .product-card__title a {
+  color: inherit;
+  text-decoration-color: var(--color-border);
+  text-underline-offset: 3px;
+}
+
+.catalog-page .product-card__title a:hover {
+  color: var(--color-primary);
+}
+
+.home-page .site-nav__list,
+.catalog-page .site-nav__list {
+  flex-direction: row;
+  justify-content: flex-start;
+  gap: var(--space-xs);
+}
+
+.home-page .site-nav__link,
+.catalog-page .site-nav__link {
+  padding: var(--space-sm);
 }
 
 @media (min-width: 900px) {

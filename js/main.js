@@ -1,5 +1,5 @@
 function formatPrice(price) {
-  return `${price} руб.`;
+  return `${price.toLocaleString('ru-RU')} руб.`;
 }
 
 function calculateDiscount(price, discountPercent) {

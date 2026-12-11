@@ -66,36 +66,17 @@
           <p>Кофемашины, чайники и другие товары для кухни и дома.</p>
           <a class="button button--primary" href="catalog.html">Открыть каталог</a>
         </div>
-        <picture>
-          <source media="(min-width: 1200px)" srcset="images/product-960.svg">
-          <source media="(min-width: 768px)" srcset="images/product-640.svg">
-          <img src="images/product-480.svg" alt="Белая упаковка учебного товара"
-            width="480" height="320" class="hero__image">
-        </picture>
-      </section>
-
-      <section class="section js-check" aria-labelledby="js-check-title">
-        <h2 id="js-check-title">Проверка JavaScript</h2>
-        <p class="js-message" aria-live="polite">JavaScript пока не выполнился.</p>
-        <pre class="product-output"></pre>
-      </section>
-
-      <section class="section" id="advantages">
-        <h2 class="section__title">Преимущества проекта</h2>
-
-        <ul class="advantages-list">
-          <li>понятная HTML-структура;</li>
-          <li>семантические блоки страницы;</li>
-          <li>подключение внешнего CSS-файла;</li>
-          <li>подготовка к разработке многостраничного сайта.</li>
-        </ul>
+        <img src="images/coffee-machine.webp" alt="Кофемашина с чашкой эспрессо"
+          width="400" height="400" class="hero__image">
       </section>
 
       <section class="section" id="popular">
         <h2 class="section__title">Популярные товары</h2>
 
         <div class="products-grid">
-          <article class="product-card product-card--featured">
+          <article class="product-card">
+            <img class="product-card__image" src="images/coffee-machine.webp" alt=""
+              width="400" height="400" loading="lazy">
             <h3 class="product-card__title">Кофемашина Barista Home</h3>
             <p class="product-card__description">
               Для эспрессо и капучино дома.
@@ -111,6 +92,8 @@
           </article>
 
           <article class="product-card">
+            <img class="product-card__image" src="images/kettle.webp" alt=""
+              width="400" height="400" loading="lazy">
             <h3 class="product-card__title">Электрический чайник Тёплый дом</h3>
             <p class="product-card__description">
               Для быстрого кипячения воды.
@@ -126,6 +109,8 @@
           </article>
 
           <article class="product-card">
+            <img class="product-card__image" src="images/coffee-grinder.webp" alt=""
+              width="400" height="400" loading="lazy">
             <h3 class="product-card__title">Кофемолка Арома</h3>
             <p class="product-card__description">
               Для свежего помола кофейных зёрен.
@@ -142,14 +127,20 @@
         </div>
       </section>
 
-      <aside class="aside-info">
-        <h2>Информация для студентов</h2>
-        <p>
-          На следующих практических занятиях этот проект будет расширяться:
-          появятся формы, модальное окно, дополнительные страницы, Flex/Grid,
-          БЭМ-структура и адаптивная версия сайта.
-        </p>
-      </aside>
+      <section class="section" id="advantages">
+        <h2 class="section__title">Возможности магазина</h2>
+        <ul class="advantages-list">
+          <li>Поиск и фильтрация товаров.</li>
+          <li>Корзина с сохранением выбранных позиций.</li>
+          <li>Оформление заявки с проверкой полей.</li>
+        </ul>
+      </section>
+
+      <section class="section js-check" aria-labelledby="js-check-title">
+        <h2 id="js-check-title">Проверка JavaScript</h2>
+        <p class="js-message" aria-live="polite">JavaScript пока не выполнился.</p>
+        <pre class="product-output"></pre>
+      </section>
     </main>
 
     <footer class="site-footer" id="contacts">

@@ -17,7 +17,10 @@ function createProductCard(product) {
   image.loading = 'lazy';
   const title = document.createElement('h2');
   title.className = 'product-card__title';
-  title.textContent = product.title;
+  const productLink = document.createElement('a');
+  productLink.href = `product.html?id=${product.id}`;
+  productLink.textContent = product.title;
+  title.append(productLink);
   const description = document.createElement('p');
   description.className = 'product-card__description';
   description.textContent = product.description;
@@ -32,7 +35,7 @@ function createProductCard(product) {
   button.className = 'button button--primary product-card__button';
   button.type = 'button';
   button.dataset.productId = product.id;
-  button.textContent = 'В корзину';
+  button.textContent = product.isAvailable ? 'В корзину' : 'Недоступно';
   button.disabled = !product.isAvailable;
   card.append(image, title, description, price, status, button);
   return card;

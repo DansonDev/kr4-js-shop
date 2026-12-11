@@ -7,9 +7,12 @@
       name="description"
       content="Описание, цена и характеристики товара 1 в учебном интернет-магазине."
     />
-    <title>Товар 1 — Учебный интернет-магазин</title>
+    <title>Товар — Учебный интернет-магазин</title>
     <link rel="stylesheet" href="css/style.css" />
     <link rel="stylesheet" href="css/responsive.css" />
+    <script src="js/data.js" defer></script>
+    <script src="js/main.js" defer></script>
+    <script src="js/product.js" defer></script>
   </head>
   <body>
     <a class="skip-link" href="#main">Перейти к основному содержимому</a>
@@ -59,64 +62,67 @@
     <main id="main" tabindex="-1">
       <nav class="breadcrumbs" aria-label="Хлебные крошки">
         <a class="breadcrumbs__link" href="index.html">Главная</a>
-        <span class="breadcrumbs__current">Товар 1</span>
+        <a class="breadcrumbs__link" href="catalog.html">Каталог</a>
+        <span class="breadcrumbs__current">Товар</span>
       </nav>
       <article class="section product-details">
-        <h1>Товар 1</h1>
-        <img
-          class="product-details__image"
-          src="images/product.svg"
-          alt="Белая упаковка товара 1"
-          width="600"
-          height="400"
-        />
-        <p>Краткое описание учебного товара.</p>
-        <p class="product-details__price">Цена: 1000 руб.</p>
-        <section class="product-specs">
-          <h2>Характеристики товара</h2>
-          <dl>
-            <div class="product-specs__row">
-              <dt>Категория</dt>
-              <dd>Учебный товар</dd>
-            </div>
-            <div class="product-specs__row">
-              <dt>Цена</dt>
-              <dd>1000 руб.</dd>
-            </div>
-            <div class="product-specs__row">
-              <dt>Наличие</dt>
-              <dd>В наличии</dd>
-            </div>
-          </dl>
-        </section>
-        <div class="table-wrapper" role="region" aria-labelledby="product-table-caption" tabindex="0">
-        <table class="product-table">
-          <caption class="product-table__caption" id="product-table-caption">
-            Характеристики товара
-          </caption>
-          <thead>
-            <tr>
-              <th class="product-table__cell" scope="col">Параметр</th>
-              <th class="product-table__cell" scope="col">Значение</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <th class="product-table__cell" scope="row">Категория</th>
-              <td class="product-table__cell">Учебный товар</td>
-            </tr>
-            <tr>
-              <th class="product-table__cell" scope="row">Цена</th>
-              <td class="product-table__cell">1000 руб.</td>
-            </tr>
-            <tr>
-              <th class="product-table__cell" scope="row">Наличие</th>
-              <td class="product-table__cell">В наличии</td>
-            </tr>
-          </tbody>
-        </table>
+        <h1 id="product-title">Товар</h1>
+        <p id="product-missing" hidden>Товар не найден. <a href="catalog.html">Вернуться в каталог</a>.</p>
+        <div id="product-content" hidden>
+          <img
+            class="product-details__image"
+            alt=""
+            width="600"
+            height="400"
+          />
+          <p id="product-description"></p>
+          <p class="product-details__price" data-value="price"></p>
+          <section class="product-specs">
+            <h2>Характеристики товара</h2>
+            <dl>
+              <div class="product-specs__row">
+                <dt>Категория</dt>
+                <dd data-value="category"></dd>
+              </div>
+              <div class="product-specs__row">
+                <dt>Цена</dt>
+                <dd data-value="price"></dd>
+              </div>
+              <div class="product-specs__row">
+                <dt>Наличие</dt>
+                <dd data-value="status"></dd>
+              </div>
+            </dl>
+          </section>
+          <div class="table-wrapper" role="region" aria-labelledby="product-table-caption" tabindex="0">
+          <table class="product-table">
+            <caption class="product-table__caption" id="product-table-caption">
+              Характеристики товара
+            </caption>
+            <thead>
+              <tr>
+                <th class="product-table__cell" scope="col">Параметр</th>
+                <th class="product-table__cell" scope="col">Значение</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th class="product-table__cell" scope="row">Категория</th>
+                <td class="product-table__cell" data-value="category"></td>
+              </tr>
+              <tr>
+                <th class="product-table__cell" scope="row">Цена</th>
+                <td class="product-table__cell" data-value="price"></td>
+              </tr>
+              <tr>
+                <th class="product-table__cell" scope="row">Наличие</th>
+                <td class="product-table__cell" data-value="status"></td>
+              </tr>
+            </tbody>
+          </table>
+          </div>
+          <a class="button button--primary" href="order.html">Оставить заявку</a>
         </div>
-        <a class="button button--primary" href="order.html">Оставить заявку</a>
       </article>
     </main>
     <footer class="site-footer">
