@@ -311,3 +311,56 @@ main {
 #promo-code {
   width: min(100%, 220px);
 }
+
+.home-page .hero {
+  gap: var(--space-xl);
+  padding: clamp(24px, 5vw, 48px);
+  border: 1px solid #d5e4f6;
+}
+
+.home-page .hero__title,
+.home-page .hero p,
+.home-page .js-check h2 {
+  margin: 0;
+}
+
+.home-page .hero p {
+  color: var(--color-muted);
+}
+
+.home-page .hero .button {
+  justify-self: start;
+}
+
+.home-page .hero__image {
+  border: 1px solid #d5e4f6;
+  border-radius: var(--radius-md);
+}
+
+.home-page .section {
+  padding-block: var(--space-md);
+}
+
+.home-page .js-check {
+  padding: var(--space-md) var(--space-lg);
+  border-left: 3px solid var(--color-primary);
+  border-radius: var(--radius-sm);
+  background-color: var(--color-surface);
+}
+
+.home-page .product-output {
+  margin-bottom: 0;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.home-page .product-card__price {
+  margin-bottom: var(--space-sm);
+  color: var(--color-primary-dark);
+}
+
+@media (min-width: 900px) {
+  .home-page .products-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}

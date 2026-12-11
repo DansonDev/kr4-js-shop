@@ -14,7 +14,7 @@
     <script src="js/main.js" defer></script>
   </head>
 
-  <body>
+  <body class="home-page">
     <a class="skip-link" href="#main">Перейти к основному содержимому</a>
     <header class="site-header">
       <div class="site-header__inner">
@@ -62,13 +62,9 @@
       <!-- Основное содержимое страницы -->
       <section class="hero">
         <div class="hero__content">
-        <h1 class="hero__title">Учебный интернет-магазин</h1>
-        <p>
-          Это стартовая страница учебного frontend-проекта. В дальнейшем на её
-          основе будет разработан многостраничный сайт интернет-магазина или
-          каталога услуг.
-        </p>
-        <a class="button button--primary" href="#popular">Перейти к товарам</a>
+          <h1 class="hero__title">Техника для дома</h1>
+          <p>Кофемашины, чайники и другие товары для кухни и дома.</p>
+          <a class="button button--primary" href="catalog.html">Открыть каталог</a>
         </div>
         <picture>
           <source media="(min-width: 1200px)" srcset="images/product-960.svg">
@@ -78,7 +74,7 @@
         </picture>
       </section>
 
-      <section class="section" aria-labelledby="js-check-title">
+      <section class="section js-check" aria-labelledby="js-check-title">
         <h2 id="js-check-title">Проверка JavaScript</h2>
         <p class="js-message" aria-live="polite">JavaScript пока не выполнился.</p>
         <pre class="product-output"></pre>
@@ -100,51 +96,45 @@
 
         <div class="products-grid">
           <article class="product-card product-card--featured">
-            <span class="product-card__badge">Хит</span>
-            <img src="images/product-640.svg"
-              srcset="images/product-480.svg 480w, images/product-640.svg 640w, images/product-960.svg 960w"
-              sizes="(min-width: 1280px) 260px, (min-width: 1024px) 340px, (min-width: 640px) calc(50vw - 40px), calc(100vw - 64px)"
-              alt="Белая упаковка товара 1" width="640" height="427"
-              loading="lazy" class="product-card__image">
-            <h3 class="product-card__title">Товар 1</h3>
+            <h3 class="product-card__title">Кофемашина Barista Home</h3>
             <p class="product-card__description">
-              Краткое описание учебного товара.
+              Для эспрессо и капучино дома.
             </p>
-            <p class="product-card__price">Цена: 1000 руб.</p>
+            <p class="product-card__price">17 991 руб.</p>
             <button
               class="button button--primary product-card__button"
               type="button"
-              data-product="Товар 1"
+              data-product="Кофемашина Barista Home"
             >
               Заказать
             </button>
           </article>
 
           <article class="product-card">
-            <h3 class="product-card__title">Товар 2</h3>
+            <h3 class="product-card__title">Электрический чайник Тёплый дом</h3>
             <p class="product-card__description">
-              Краткое описание учебного товара.
+              Для быстрого кипячения воды.
             </p>
-            <p class="product-card__price">Цена: 1500 руб.</p>
+            <p class="product-card__price">4 990 руб.</p>
             <button
               class="button button--primary product-card__button"
               type="button"
-              data-product="Товар 2"
+              data-product="Электрический чайник Тёплый дом"
             >
               Заказать
             </button>
           </article>
 
           <article class="product-card">
-            <h3 class="product-card__title">Товар 3</h3>
+            <h3 class="product-card__title">Кофемолка Арома</h3>
             <p class="product-card__description">
-              Краткое описание учебного товара.
+              Для свежего помола кофейных зёрен.
             </p>
-            <p class="product-card__price">Цена: 2000 руб.</p>
+            <p class="product-card__price">2 650,50 руб.</p>
             <button
               class="button button--primary product-card__button"
               type="button"
-              data-product="Товар 3"
+              data-product="Кофемолка Арома"
             >
               Заказать
             </button>
