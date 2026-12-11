@@ -510,3 +510,7 @@ textarea:focus-visible {
   overflow-wrap: anywhere;
   background: #eef5ff;
 }
+
+.form-error { color: var(--color-danger); margin: 0; }
+.form-error:empty, .form-message:empty { display: none; }
+.form-message { color: var(--color-success); }
