@@ -503,3 +503,10 @@ textarea:focus-visible {
     scroll-behavior: auto;
   }
 }
+
+.product-output {
+  padding: 16px;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  background: #eef5ff;
+}
