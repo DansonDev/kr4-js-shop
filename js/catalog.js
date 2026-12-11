@@ -4,8 +4,7 @@ const categoryFilter = document.querySelector('#category-filter');
 const sortSelect = document.querySelector('#sort-select');
 const catalogCount = document.querySelector('.catalog-count');
 const catalogEmpty = document.querySelector('.catalog-empty');
-const cartCounter = document.querySelector('.cart-counter');
-const cartItems = [];
+const resetCatalog = document.querySelector('#reset-catalog');
 const catalogState = { query: '', category: 'all', sort: 'default' };
 
 function createProductCard(product) {
@@ -67,10 +66,13 @@ sortSelect.addEventListener('change', () => {
 productsContainer.addEventListener('click', (event) => {
   const button = event.target.closest('button[data-product-id]');
   if (!button) return;
-  const product = findProductById(products, Number(button.dataset.productId));
-  if (product && product.isAvailable) {
-    cartItems.push(product);
-    cartCounter.textContent = `В корзине: ${cartItems.length}`;
-  }
+  addToCart(Number(button.dataset.productId));
+});
+resetCatalog.addEventListener('click', () => {
+  searchInput.value = catalogState.query = '';
+  categoryFilter.value = catalogState.category = 'all';
+  sortSelect.value = catalogState.sort = 'default';
+  updateCatalog();
+  searchInput.focus();
 });
 updateCatalog();

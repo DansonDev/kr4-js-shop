@@ -12,6 +12,7 @@
     <link rel="stylesheet" href="css/responsive.css" />
     <script src="js/data.js" defer></script>
     <script src="js/main.js" defer></script>
+    <script src="js/cart.js" defer></script>
     <script src="js/catalog.js" defer></script>
   </head>
   <body>
@@ -69,8 +70,7 @@
       <section class="section">
         <h1>Каталог товаров</h1>
         <p>
-          На этой странице представлен учебный каталог товаров. В дальнейшем
-          здесь будут добавлены фильтры, сортировка и более подробные карточки.
+          Выберите категорию или найдите товар по названию.
         </p>
       </section>
 
@@ -88,8 +88,11 @@
             <option value="price-desc">Сначала дороже</option><option value="title-asc">По названию А–Я</option>
           </select></p>
         <p class="catalog-count" aria-live="polite"></p>
-        <p class="cart-counter" aria-live="polite">В корзине: 0</p>
-        <p class="catalog-empty" hidden>По выбранным условиям товары не найдены.</p>
+        <p><a href="cart.html">Открыть корзину</a> · <span class="cart-counter" aria-live="polite">В корзине: 0</span></p>
+        <div class="catalog-empty" hidden>
+          <p>По выбранным условиям товары не найдены.</p>
+          <button type="button" class="button button--primary" id="reset-catalog">Сбросить фильтры</button>
+        </div>
         <div class="products-grid" data-products-container></div>
       </section>
     </main>

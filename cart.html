@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Корзина — Учебный интернет-магазин</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <script src="js/data.js" defer></script>
+    <script src="js/main.js" defer></script>
+    <script src="js/cart.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Перейти к основному содержимому</a>
+    <header class="site-header">
+      <div class="site-header__inner">
+        <a class="site-header__logo" href="index.html">ShopProject</a>
+        <nav class="site-nav" aria-label="Основная навигация">
+          <ul class="site-nav__list">
+            <li><a class="site-nav__link" href="catalog.html">Каталог</a></li>
+            <li><a class="site-nav__link site-nav__link--active" href="cart.html" aria-current="page">Корзина</a></li>
+            <li><a class="site-nav__link" href="order.html">Заявка</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main id="main" tabindex="-1">
+      <section class="section">
+        <h1>Корзина</h1>
+        <p id="cart-empty">Корзина пуста. <a href="catalog.html">Перейти в каталог</a>.</p>
+        <ul id="cart-list"></ul>
+        <div id="cart-checkout" hidden>
+          <form id="promo-form">
+            <label for="promo-code">Промокод</label>
+            <input id="promo-code" name="code" type="text">
+            <button type="submit" class="button">Применить</button>
+            <p id="promo-message" role="status"></p>
+          </form>
+          <p aria-live="polite">Итого: <strong id="cart-total"></strong></p>
+          <a class="button button--primary" href="order.html">Оформить заявку</a>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <p>&copy; 2026 Учебный проект. Все права защищены.</p>
+    </footer>
+  </body>
+</html>
