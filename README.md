@@ -12,6 +12,8 @@
 
 ## Запуск
 
+[Открыть КР №4 на GitHub Pages](https://dansondev.github.io/kr4-js-shop/).
+
 Откройте папку проекта в VS Code. В терминале выполните `python3 -m http.server 8000`, затем откройте `http://localhost:8000` в Integrated Browser. В DevTools → Console видны свойства товара и расчёты. Запуск через HTTP нужен для общего хранилища корзины на страницах сайта.
 
 `index.html` — главная, `catalog.html` — каталог, `product.html` — пример страницы товара, `cart.html` — корзина, `order.html` — заявка, `contacts.html` — контакты. В `css/` находятся основные и адаптивные стили, в `images/` — изображения.
