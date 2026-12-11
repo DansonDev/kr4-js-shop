@@ -10,7 +10,7 @@
     <title>Оформление заявки — Учебный интернет-магазин</title>
     <link rel="stylesheet" href="css/style.css" />
     <link rel="stylesheet" href="css/responsive.css" />
-    <script src="js/main.js" defer></script>
+    <script src="js/validation.js" defer></script>
   </head>
   <body>
     <a class="skip-link" href="#main">Перейти к основному содержимому</a>
@@ -63,10 +63,6 @@
       <section class="section order-page">
         <h1>Оформление заявки</h1>
         <p>Заполните форму, чтобы оставить заявку на товар.</p>
-        <div class="form-errors" id="form-errors" role="alert" hidden>
-          <p>Исправьте ошибки в полях:</p>
-          <ul id="form-errors-list"></ul>
-        </div>
         <form
           class="order-form"
           id="order-form"
@@ -78,7 +74,7 @@
             <label class="order-form__label" for="order-name">Имя</label>
             <input
               class="order-form__input"
-              id="order-name"
+              id="order-name" aria-describedby="order-name-error"
               name="name"
               type="text"
               placeholder="Введите ваше имя"
@@ -86,25 +82,27 @@
               autocomplete="given-name"
               required
             />
+            <p class="form-error" id="order-name-error" aria-live="polite"></p>
           </div>
           <div class="order-form__field">
             <label class="order-form__label" for="order-email">E-mail</label>
             <input
               class="order-form__input"
-              id="order-email"
+              id="order-email" aria-describedby="order-email-error"
               name="email"
               type="email"
               placeholder="example@mail.ru"
               autocomplete="email"
               required
             />
+            <p class="form-error" id="order-email-error" aria-live="polite"></p>
           </div>
           <div class="order-form__field">
             <label class="order-form__label" for="order-phone">Телефон</label>
             <input
               class="order-form__input"
               id="order-phone"
-              aria-describedby="order-phone-hint"
+              aria-describedby="order-phone-hint order-phone-error"
               name="phone"
               type="tel"
               inputmode="tel"
@@ -112,6 +110,7 @@
               pattern="^\+7 \(\d{3}\) \d{3}-\d{2}-\d{2}$"
               required
             />
+            <p class="form-error" id="order-phone-error" aria-live="polite"></p>
             <small class="order-form__hint" id="order-phone-hint">Формат: +7 (900) 000-00-00</small>
           </div>
           <div class="order-form__field">
@@ -169,8 +168,7 @@
             </button>
           </div>
         </form>
-        <p class="success-message" id="success-message" role="status" hidden>
-          Форма успешно отправлена!
+        <p class="form-message" role="status">
         </p>
       </section>
     </main>
